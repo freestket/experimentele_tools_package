@@ -1,23 +1,41 @@
 [build-system]
-    requires = ["hatchling >= 1.26"]
+    requires = ["hatchling", "hatch-requirements-txt"]
     build-backend = "hatchling.build"
 
+
 [project]
+    dynamic = ["dependencies"]
+
     name = "experimentele_tools_package"
     version = "0.0.1"
+
     authors = [
         { name="Free Staquet", email="freestaquet@hotmail.com" },
     ]
+    maintainers = [
+        { name="Free Staquet", email="freestaquet@hotmail.com"}
+    ]
+
     description = "Package with tools for Experimentele Basistechnieken"
     readme = "README.md"
+
     requires-python = ">=3.9"
+
     classifiers = [
         "Programming Language :: Python :: 3",
         "Operating System :: OS Independent",
     ]
+    keywords = ["experimental physics", "tools"]
+
     license = "MIT"
-    license-files = ["LICENSE.*"]
+    license-files = ["LICENSE"]
+
+
+[tool.hatch.metadata.hooks.requirements_txt]
+    files = ["requirements.txt"]
+    
 
 [project.urls]
     Homepage = "https://github.com/freestket/experimentele_tools_package"
+    Repository = "https://github.com/freestket/experimentele_tools_package"
     Issues = "https://github.com/freestket/experimentele_tools_package/issues"
