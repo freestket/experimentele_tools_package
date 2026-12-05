@@ -3,11 +3,11 @@
     build-backend = "hatchling.build"
 
 
+
 [project]
-    dynamic = ["dependencies"]
+    dynamic = ["dependencies", "version"]
 
     name = "experimentele_tools_package"
-    version = "0.0.2"
 
     authors = [
         { name="Free Staquet", email="freestaquet@hotmail.com" },
@@ -31,11 +31,25 @@
     license-files = ["LICENSE"]
 
 
-[tool.hatch.metadata.hooks.requirements_txt]
-    files = ["requirements.txt"]
-    
 
 [project.urls]
     Homepage = "https://github.com/freestket/experimentele_tools_package"
     Repository = "https://github.com/freestket/experimentele_tools_package"
     Issues = "https://github.com/freestket/experimentele_tools_package/issues"
+
+
+
+[tool.hatch.version]
+    path = "src/experimentele_tools_package/__about__.py"
+
+
+
+[tool.hatch.metadata.hooks.requirements_txt]
+    files = ["requirements.txt"]
+
+
+
+[tool.hatch.build.targets.sdist]
+exclude = [
+  "/.github",
+]
