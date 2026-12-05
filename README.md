@@ -2,6 +2,10 @@
 
 [![codecov](https://codecov.io/gh/freestket/experimentele_tools_package/branch/main/graph/badge.svg)](https://codecov.io/gh/freestket/experimentele_tools_package)
 
+## Installation instructions (TestPyPi)
+
+                pip install -i https://test.pypi.org/simple/ experimentele-tools-package
+
 ## TODO:
 
 - Tests (python3 -m unittest discover -s tests -p *_test.py)
