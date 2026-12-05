@@ -5,6 +5,8 @@ on:
         branches: ["main"]
     #pull_request:
     #  branches: [ "main" ]
+    release:
+        types: [published]
 
 jobs:
     build:
@@ -36,7 +38,7 @@ jobs:
     publish-to-testpypi:
         name: >-
             Publish to TestPyPi
-        if: startsWith(github.ref, 'refs/tags/') # only publish to PyPI on tag pushes
+        if: startsWith(github.ref, 'refs/tags/v')
         needs: 
         - build
         runs-on: ubuntu-latest
