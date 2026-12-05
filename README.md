@@ -1,5 +1,7 @@
 # Tools voor experimentele basistechnieken:
 
+[![codecov](https://codecov.io/gh/freestket/experimentele_tools_package/branch/main/graph/badge.svg)](https://codecov.io/gh/freestket/experimentele_tools_package)
+
 ## TODO:
 
 - Tests (python3 -m unittest discover -s tests -p *_test.py)
