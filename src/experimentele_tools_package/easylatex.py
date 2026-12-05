@@ -4,6 +4,8 @@ A package containing useful tools to make the transition from data/software to L
 TODO:
     Check/finish documentation
     Add table customization options
+    Add polars and pandas generation
+    Add and check ufloat support to include errors
 
     Figure out possibilities for figure LaTeX generators
 """
