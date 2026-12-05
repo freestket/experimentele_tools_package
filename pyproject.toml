@@ -4,7 +4,7 @@
 
 
 [project]
-    dynamic = ["dependencies", ""]
+    dynamic = ["dependencies"]
 
     name = "experimentele_tools_package"
     version = "0.0.2"
