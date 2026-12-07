@@ -1,6 +1,8 @@
 # Tools voor experimentele basistechnieken:
 
-[![Testing](https://github.com/freestket/experimentele_tools_package/actions/workflows/testing.yml/badge.svg)](https://github.com/freestket/experimentele_tools_package/actions/workflows/testing.yml)
+![Release](https://img.shields.io/github/v/release/freestket/experimentele_tools_package)
+[![Publish to TestPyPi](https://github.com/freestket/experimentele_tools_package/actions/workflows/publish-to-testpypi.yml/badge.svg?branch=main)](https://github.com/freestket/experimentele_tools_package/actions/workflows/publish-to-testpypi.yml)
+[![Testing](https://github.com/freestket/experimentele_tools_package/actions/workflows/testing.yml/badge.svg?branch=main)](https://github.com/freestket/experimentele_tools_package/actions/workflows/testing.yml)
 [![codecov](https://codecov.io/gh/freestket/experimentele_tools_package/branch/main/graph/badge.svg)](https://codecov.io/gh/freestket/experimentele_tools_package)
 
 ## Installation instructions (TestPyPi)
