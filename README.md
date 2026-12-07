@@ -1,5 +1,6 @@
 # Tools voor experimentele basistechnieken:
 
+[![tests](https://github.com/freestket/epxerimentele_tools_package/actions/workflows/testing.yml/badge.svg)](https://github.com/freestket/experimentele_tools_package/actions/workflows/testing.yml)
 [![codecov](https://codecov.io/gh/freestket/experimentele_tools_package/branch/main/graph/badge.svg)](https://codecov.io/gh/freestket/experimentele_tools_package)
 
 ## Installation instructions (TestPyPi)
