@@ -7,7 +7,9 @@
 
 ## Installation instructions (TestPyPi)
 
-                pip install -i https://test.pypi.org/simple/ experimentele-tools-package
+```shell
+pip install -i https://test.pypi.org/simple/ experimentele-tools-package
+```
 
 ## TODO:
 
